@@ -1,0 +1,16 @@
+[package]
+name = "Quality-Metrics-Dashboard"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0xbb911b3d2affe05738debf0367e99a8c2173377563383854946844d41dd549a6"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
